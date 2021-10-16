@@ -1,8 +1,4 @@
-## Generalidades de arquitectura
-#### Documento
-* [SharePoint](https://uniandes-my.sharepoint.com/:w:/g/personal/j_acevedob_uniandes_edu_co/EfXL89oti3VNvk1xsoN5e70B_mOKMQ9kO40hVjfBhU2mEg?e=dG8kTE)
-* [Descargar](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo09/files/7073433/EX20MT2DA-DIS-Documento-de-Arquitectura.1.docx)
-
+## Generalidades 
 
 ## Objetivo 
 
