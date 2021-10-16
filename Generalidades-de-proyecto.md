@@ -2,12 +2,15 @@
 
 ## Objetivo 
 
-Diseñar e Implementar un API REST para realizar la conversión del formato de archivos de audio.
+Crear una aplicación web que será ofrecida gratuitamente a usuarios de internet para que estos puedan subir abiertamente diferentes archivos de audio y poder cambiarles su formato.
  
 
 ## Descripción 
 
-La solución **CONVERSOR** realizará la conversión de formato de archivos de audio autenticando previamente los usuarios.  
+El modelo general de funcionamiento de la aplicación **CONVERSOR** se basa en crear una cuenta en el portal web y acceder al administrador de archivos. Una vez la cuenta ha sido creada, el usuario puede subir archivos y solicitar el cambio de formato de estos para descargarlos. La aplicación web le permite a un usuario convertir archivos multimedia en línea de un formato a otro (Audio), seleccionando únicamente el formato destino.
+
+La aplicación permite convertir entre los formatos de audio:
+MP3 - ACC - OGG - WAV – WMA
 
 Requerimientos: 
 
