@@ -8,9 +8,6 @@
 
 -----------
 #### Seguimiento y Control
-##### Planeación
-* [Backlog](backlog)
-* [Historias de Usuario](historias)
 ##### Entrega 1
 * [Plan Pruebas - informe](planpuebas1)
 * [Conclusiones](conclusiones1)
