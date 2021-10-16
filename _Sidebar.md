@@ -8,11 +8,6 @@
 #### Estrategia de arquitectura – General
 ##### Arquitectura - Inicial 
 * [Generalidades](Generalidades-de-Arquitectura)
-* [Diagrama de Contexto](Diagrama-de-contexto)
-* [Diagrama de Componentes](Diagrama-de-componentes)
-* [Diagrama de Clases](Diagrama-de-clases)
-* [Diagrama de Despliegue](Diagrama-de-despliegue)
-* [Diagrama de Navegación](Diagrama-de-navegacion)
 
 -----------
 #### Seguimiento y Control
