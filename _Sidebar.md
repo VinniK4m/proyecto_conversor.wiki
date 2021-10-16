@@ -4,7 +4,7 @@
 
 -----------
 #### Estrategia de arquitectura – General
-##### Arquitectura - Inicial 
+##### Arquitectura 
 * [Generalidades](Generalidades-de-Arquitectura)
 
 -----------
@@ -13,19 +13,13 @@
 * [Backlog](backlog)
 * [Historias de Usuario](historias)
 ##### Entrega 1
-* [Reuniones seguimiento](reuniones-seguimientos1)
-* [Historias de usuario](Historias-usuario1)
-* [Flujo de trabajo](Flujo-de-trabajo)
-* [Retrospectiva](Retrospectiva)
+* [Plan Pruebas - informe](planpuebas1)
+* [Conclusiones](conclusiones1)
 ##### Entrega 2
-* [Reuniones seguimiento](reuniones-seguimientos2)
-* [Historias de usuario](Historias-usuario2)
-* [Flujo de trabajo](Flujo-de-trabajo)
-* [Retrospectiva](Retrospectiva2)
+* [Plan Pruebas - informe](planpuebas2)
+* [Conclusiones](conclusiones2)
 ##### Entrega 3
-* [Reuniones seguimiento](reuniones-seguimientos3)
-* [Historias de usuario](Historias-usuario3)
-* [Flujo de trabajo](Flujo-de-trabajo)
-* [Retrospectiva](Retrospectiva3)
+* [Plan Pruebas - informe](planpuebas3)
+* [Conclusiones](conclusiones3)
 -----------
 
