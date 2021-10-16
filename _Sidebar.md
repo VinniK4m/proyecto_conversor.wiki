@@ -1,6 +1,5 @@
 #### Visión del Proyecto
 * [Generalidades](Generalidades-de-proyecto)
-* [Calculo de Velocidad Sprint 1](Calculo-de-velocidad)
 
 -----------
 #### Estrategia de arquitectura – General
