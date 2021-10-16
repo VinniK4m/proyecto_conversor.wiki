@@ -1,12 +1,8 @@
 #### Visión del Proyecto
-* [Visual Story Map](Visual-Story-Map)
+* [Generalidades](Generalidades-de-proyecto)
 * [Calculo de Velocidad Sprint 1](Calculo-de-velocidad)
 * [Calculo de Velocidad Sprint 2](Calculo-de-velocidadS2)
-* [Riesgos](Riesgos)
-
------------
-#### Requerimientos
-* [Reqs](Sprint-1)
+* [Calculo de Velocidad Sprint 2](Calculo-de-velocidadS2)
 
 -----------
 #### Estrategia de arquitectura – General
@@ -18,28 +14,25 @@
 * [Diagrama de Despliegue](Diagrama-de-despliegue)
 * [Diagrama de Navegación](Diagrama-de-navegacion)
 
-
------------
-#### Documentación para Usuarios
-* En la próxima semana
-
-
 -----------
 #### Seguimiento y Control
+##### Inception
+* [Backlog](backlog)
+* [Historias de Usuario](historias)
 ##### Sprint 1
-* [Sprint Review](Sprint-Review)
-* [Canvas](canvas)
-* [Daily Meeting](Daily-Meeting)
-* [Historias de usuario](Historias-usuario)
+* [Reuniones seguimiento](reuniones-seguimientos1)
+* [Historias de usuario](Historias-usuario1)
 * [Flujo de trabajo](Flujo-de-trabajo)
 * [Retrospectiva](Retrospectiva)
-
------------
-#### Seguimiento y Control
 ##### Sprint 2
-* [Sprint Review](Sprint-Review2)
-* [Daily Meeting](Daily-Meeting2)
+* [Reuniones seguimiento](reuniones-seguimientos2)
 * [Historias de usuario](Historias-usuario2)
 * [Flujo de trabajo](Flujo-de-trabajo)
-* [Refactor](Refactor)
 * [Retrospectiva](Retrospectiva2)
+##### Sprint 3
+* [Reuniones seguimiento](reuniones-seguimientos3)
+* [Historias de usuario](Historias-usuario3)
+* [Flujo de trabajo](Flujo-de-trabajo)
+* [Retrospectiva](Retrospectiva3)
+-----------
+
